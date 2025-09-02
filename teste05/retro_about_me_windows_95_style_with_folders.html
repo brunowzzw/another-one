@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>★ about me — retro</title>
+  <style>
+    :root{
+      --bg:#e9ecf1;
+      --ink:#111;
+      --panel:#f4f6fb;
+      --accent:#6b87ff;
+      --shadow:#b9c3d6;
+      --shadow-dark:#7e8aa3;
+    }
+    body{margin:0;background:var(--bg);font-family:"Segoe UI",Tahoma,sans-serif;overflow:hidden;}
+    .taskbar{position:fixed;left:0;right:0;bottom:0;height:44px;background:#d9d9d9;border-top:3px solid #fff;display:flex;align-items:center;padding:6px;gap:8px;z-index:1000;}
+    .start{font:700 14px monospace;padding:8px 16px;background:#efefef;border:3px solid;border-color:#fff #7b7b7b #7b7b7b #fff;cursor:pointer;}
+    .start-menu{position:fixed;bottom:44px;left:6px;width:220px;background:#efefef;border:3px solid;border-color:#fff #7b7b7b #7b7b7b #fff;display:none;flex-direction:column;z-index:2000;}
+    .start-menu button{background:none;border:none;text-align:left;padding:8px 10px;font:14px monospace;cursor:pointer;}
+    .start-menu button:hover{background:#cfd4e0;}
+    .clock{margin-left:auto;font:700 13px monospace;padding:8px 12px;background:#efefef;border:3px solid;border-color:#fff #7b7b7b #7b7b7b #fff;}
+    .win{position:absolute;width:min(560px,92vw);background:var(--panel);border:3px solid;border-color:#fff var(--shadow-dark) var(--shadow-dark) #fff;box-shadow:8px 8px 0 var(--shadow);}
+    .titlebar{display:flex;align-items:center;gap:10px;background:linear-gradient(#2d4cff,#6b87ff);color:#fff;padding:8px 10px;cursor:move;}
+    .titlebar .btn{margin-left:auto;display:flex;gap:6px;}
+    .titlebar .dot{width:14px;height:14px;background:#fff;border:2px solid #1830aa;}
+    .content{padding:14px;}
+    .id-card{display:grid;grid-template-columns:150px 1fr;gap:16px;background:linear-gradient(135deg,#ffd7e9,#9fe0c8);padding:14px;border-radius:6px;}
+    .id-photo{background:#fff;border:2px dashed #c7c7c7;aspect-ratio:3/4;display:grid;place-items:center;}
+    .id-photo .ph{width:70%;height:70%;border-radius:50%;background:#eaeaea;}
+    .id-fields b{font-family:monospace;}
+    .links{display:flex;gap:20px;flex-wrap:wrap;margin-top:10px;}
+    .icon{width:90px;text-align:center;font:12px monospace;color:#000;text-decoration:none;}
+    .icon img{width:80px;height:auto;display:block;margin:auto;border:2px solid #7b7b7b;background:#fff;}
+    video{width:100%;border:3px solid #7b7b7b;background:#000;}
+  </style>
+</head>
+<body>
+  <!-- ID Window -->
+  <section class="win" id="win-id" style="top:6vh;left:4vw;z-index:5;">
+    <div class="titlebar" data-drag="#win-id">
+      <span>Lucky Identification Card</span>
+      <div class="btn"><div class="dot"></div><div class="dot"></div></div>
+    </div>
+    <div class="content">
+      <div class="id-card">
+        <div class="id-photo"><div class="ph"></div></div>
+        <div class="id-fields">
+          <div><b>Name:</b> Bruno of a typo</div>
+          <div><b>Nickname:</b> @bruno_dantas147</div>
+          <div><b>About:</b> Romanticizing my miserable condition</div>
+          <div><b>Studies:</b> Languages Graduate | Polyglot (ES • EN • PT • 中文 • 日本語 • FR • IT)</div>
+          <div><b>Focus:</b> Cybersecurity Student | Postgrad in Special Education, ASD & Literacy</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Janelas de vídeo -->
+  <section class="win" id="win-1222233" style="top:20vh;left:20vw;z-index:4;display:none;">
+    <div class="titlebar" data-drag="#win-1222233"><span>Media Player — 1222233.mp4</span><div class="btn"><div class="dot"></div><div class="dot"></div></div></div>
+    <div class="content"><video controls><source src="1222233.mp4" type="video/mp4"></video></div>
+  </section>
+
+  <section class="win" id="win-1222" style="top:25vh;left:25vw;z-index:3;display:none;">
+    <div class="titlebar" data-drag="#win-1222"><span>Media Player — 1222.mp4</span><div class="btn"><div class="dot"></div><div class="dot"></div></div></div>
+    <div class="content"><video controls><source src="1222.mp4" type="video/mp4"></video></div>
+  </section>
+
+  <section class="win" id="win-get1" style="top:30vh;left:30vw;z-index:2;display:none;">
+    <div class="titlebar" data-drag="#win-get1"><span>Media Player — get (1).mp4</span><div class="btn"><div class="dot"></div><div class="dot"></div></div></div>
+    <div class="content"><video controls><source src="get (1).mp4" type="video/mp4"></video></div>
+  </section>
+
+  <section class="win" id="win-44444" style="top:35vh;left:35vw;z-index:2;display:none;">
+    <div class="titlebar" data-drag="#win-44444"><span>Media Player — 44444.mp4</span><div class="btn"><div class="dot"></div><div class="dot"></div></div></div>
+    <div class="content"><video controls><source src="44444.mp4" type="video/mp4"></video></div>
+  </section>
+
+  <!-- Pasta Vídeos com miniaturas -->
+  <section class="win" id="win-folder-videos" style="top:15vh;left:15vw;z-index:3;display:none;">
+    <div class="titlebar" data-drag="#win-folder-videos">
+      <span>Folder — Vídeos</span>
+      <div class="btn"><div class="dot"></div><div class="dot"></div></div>
+    </div>
+    <div class="content">
+      <div class="links">
+        <a class="icon" href="#" onclick="openWin('win-1222233')">
+          <img src="thumbnails/1222233.png" alt="1222233">
+          1222233.mp4
+        </a>
+        <a class="icon" href="#" onclick="openWin('win-1222')">
+          <img src="thumbnails/1222.png" alt="1222">
+          1222.mp4
+        </a>
+        <a class="icon" href="#" onclick="openWin('win-get1')">
+          <img src="thumbnails/get (1).png" alt="get (1)">
+          get (1).mp4
+        </a>
+        <a class="icon" href="#" onclick="openWin('win-44444')">
+          <img src="thumbnails/44444.png" alt="44444">
+          44444.mp4
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Taskbar -->
+  <div class="taskbar">
+    <button class="start" id="startBtn">Start</button>
+    <div class="clock" id="clock">00:00</div>
+  </div>
+  <div class="start-menu" id="startMenu">
+    <button onclick="focusWin('win-id')">Identification Card</button>
+    <button onclick="openWin('win-folder-videos')">Vídeos</button>
+  </div>
+
+  <script>
+    function focusWin(id){
+      const el=document.getElementById(id);
+      el.style.display='block';
+      const max=Math.max(...[...document.querySelectorAll('.win')].map(w=>+w.style.zIndex||1));
+      el.style.zIndex=max+1;
+    }
+    function openWin(id){
+      const el=document.getElementById(id);
+      el.style.display='block';
+      focusWin(id);
+    }
+    document.querySelectorAll('.titlebar').forEach(tb=>{
+      const target=document.querySelector(tb.getAttribute('data-drag'));
+      let sx=0,sy=0,ox=0,oy=0,dragging=false;
+      tb.addEventListener('mousedown',e=>{dragging=true;focusWin(target.id);sx=e.clientX;sy=e.clientY;ox=target.offsetLeft;oy=target.offsetTop;});
+      window.addEventListener('mousemove',e=>{if(!dragging)return;target.style.left=Math.max(0,ox+(e.clientX-sx))+"px";target.style.top=Math.max(0,oy+(e.clientY-sy))+"px";});
+      window.addEventListener('mouseup',()=>dragging=false);
+    });
+    const clock=document.getElementById('clock');
+    const updateClock=()=>{const d=new Date();clock.textContent=d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});};
+    updateClock();setInterval(updateClock,1000);
+
+    const startBtn=document.getElementById('startBtn');
+    const startMenu=document.getElementById('startMenu');
+    startBtn.addEventListener('click',()=>{
+      startMenu.style.display=startMenu.style.display==='flex'?'none':'flex';
+      startMenu.style.flexDirection='column';
+    });
+  </script>
+</body>
+</html>
